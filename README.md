@@ -44,7 +44,8 @@ python3 bin/bilingual_kit.py apply --prepared /tmp/prepared.json --input /tmp/bu
 
 ```text
 skills/chengyue-bilingual/SKILL.md   # Portable cross-platform Agent Skill
-prompts/                             # Translation, glossary, critique, digest & scoring prompts
+prompts/                             # Translation, glossary, critique, digest, scoring & PA daily prompts
+prompts/pa-daily-prompts.md          # Daily PA prompt templates (cognitive expansion / Reader digest / Notion subscriptions)
 bin/bilingual_kit.py                 # Zero-dependency Python 3.10+ CLI (stdlib + readwise CLI)
 tests/test_bilingual_kit.py          # Offline unit test suite
 dist/chengyue-bilingual-kit.zip      # Ready-to-download bundle for PAs without git
