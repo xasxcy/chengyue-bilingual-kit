@@ -1,0 +1,39 @@
+# 跨文章固定术语表
+
+跨文章固定译法，优先级高于每篇文章临时提取的术语。只收标准译法不直观、或模型容易译错/漂移的词；普通词汇不收。格式固定为 `- 英文 = 中文`，一行一条、每个词只写一个译法。只有原文出现了的词才会注入翻译上下文。
+
+- AI Agent = AI 智能体
+- Agentic = 智能体化
+- Agentic Swarms = 智能体集群
+- Vibe Coding = 凭感觉编程
+- Hallucination = 幻觉
+- Alignment = 对齐
+- Guardrails = 护栏
+- Embedding = 嵌入
+- Moat = 护城河
+- Flywheel = 飞轮效应
+- Boilerplate = 样板代码
+- Context Window = 上下文窗口
+- Prompt Engineering = 提示词工程
+- Context Engineering = 上下文工程
+- Harness Engineering = 脚手架工程
+- Reasoning Model = 推理模型
+- Inference = 推理
+- Fine-tuning = 微调
+- Distillation = 蒸馏
+- Benchmark = 基准测试
+- Scaling Law = 缩放定律
+- Open Weight = 开放权重
+- Recursive Self-Improvement = 递归自我提升
+- Tool Use = 工具调用
+- Function Calling = 函数调用
+- Human-in-the-Loop = 人类在环
+- Grounding = 事实锚定
+- Retrieval-Augmented Generation = 检索增强生成
+- Latency = 延迟
+- Throughput = 吞吐量
+- Bottleneck = 瓶颈
+- Trade-off = 权衡
+- First Principles = 第一性原理
+- Feedback Loop = 反馈闭环
+- Technical Debt = 技术债
